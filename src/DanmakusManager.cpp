@@ -27,7 +27,7 @@ namespace WTFDanmaku {
         else if (diff > 0)
             return false;
 
-        return true;
+        return a.Get() < b.Get();
     }
 
     DanmakusManager::DanmakusManager() {
